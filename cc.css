@@ -1,1 +1,11 @@
 .cc{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:16px 6%}.cc nav{display:flex;flex-wrap:wrap;gap:18px;align-items:center}.cc .logo{font-weight:800;font-size:20px}.cc .b{background:#f2b134;color:#14302f;padding:10px 18px;border-radius:8px;font-weight:700}footer.cc{display:block;border-top:1px solid #ddd;text-align:center}footer.cc a{margin:0 10px}[style*="opacity"]{opacity:1!important;transform:none!important}img{max-width:100%}.big{display:inline-block;background:#f2b134;color:#14302f;font-weight:700;font-size:18px;padding:16px 30px;border-radius:10px}
+/* Design language: see DESIGN.md */
+:root,.dark{--background:200 26% 93%;--foreground:202 28% 13%;--card:0 0% 100%;--card-foreground:202 28% 13%;--primary:92 94% 26%;--primary-foreground:0 0% 100%;--secondary:204 25% 97%;--secondary-foreground:202 28% 13%;--muted:204 25% 97%;--muted-foreground:206 30% 37%;--accent:92 94% 26%;--accent-foreground:0 0% 100%;--border:204 16% 83%;--ring:92 94% 26%}
+body{background:#e9eff2;color:#18242b;font-family:Inter,system-ui,sans-serif}h1,h2,h3{font-family:Inter,system-ui,sans-serif!important;letter-spacing:-.02em}
+[class*="bg-gradient"]{background-image:none!important}[class*="from-slate"],[class*="from-navy"],[class*="bg-slate-9"]{background-color:#18242b!important}
+[class*="text-rose"],[class*="text-violet"],[class*="text-purple"],[class*="text-teal"],[class*="text-amber"]{color:#3a5a73!important}
+[class*="bg-rose"],[class*="bg-violet"],[class*="bg-purple"],[class*="bg-teal"],[class*="bg-amber"]{background-color:#f6f8fa!important}
+[class*="border-rose"],[class*="border-violet"],[class*="border-purple"],[class*="border-teal"],[class*="border-amber"]{border-color:#cbd5dc!important}
+.cc .b,.big{background:#4f9e05;color:#fff;border-radius:12px}
+.judy{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;max-width:1000px;margin:auto;padding:72px 20px}.judy h2{font-size:2rem;font-weight:800;line-height:1.15}.judy p,.judy ul{margin-top:14px}.judy li{padding:8px 0;border-bottom:1px solid #cbd5dc}.judy .chat p{padding:16px 18px;border-radius:14px}.judy .me{background:#3a5a73;color:#fff;margin-left:40px}.judy .j{background:#fff}.judy .j b{display:block;color:#3f8104}
+section.band{background:#18242b!important}section.band h2,section.band h2 *,section.band>div>p{color:#fff!important}
