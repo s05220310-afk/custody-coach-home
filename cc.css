@@ -9,3 +9,9 @@ body{background:#e9eff2;color:#18242b;font-family:Inter,system-ui,sans-serif}h1,
 .cc .b,.big{background:#4f9e05;color:#fff;border-radius:12px}
 .judy{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;max-width:1000px;margin:auto;padding:72px 20px}.judy h2{font-size:2rem;font-weight:800;line-height:1.15}.judy p,.judy ul{margin-top:14px}.judy li{padding:8px 0;border-bottom:1px solid #cbd5dc}.judy .chat p{padding:16px 18px;border-radius:14px}.judy .me{background:#3a5a73;color:#fff;margin-left:40px}.judy .j{background:#fff}.judy .j b{display:block;color:#3f8104}
 section.band{background:#18242b!important}section.band h2,section.band h2 *,section.band>div>p{color:#fff!important}
+
+/* legibility: gradients are off, so give gradient text and white-on-gradient items solid colours */
+[class*="text-transparent"]{background:none!important;color:#3f8104!important;-webkit-text-fill-color:#3f8104!important}
+[class*="bg-gradient"][class*="text-white"],[class*="bg-gradient"]:has(>.text-white),[class*="bg-gradient"]:has(>[class*="text-primary-foreground"]){background-color:#3f8104!important}
+section.band [class*="bg-gradient"][class*="text-transparent"]{color:#9fdc6b!important;-webkit-text-fill-color:#9fdc6b!important}
+:is([class*="bg-rose"],[class*="bg-violet"],[class*="bg-purple"],[class*="bg-teal"],[class*="bg-amber"])[class*="text-white"]{color:#18242b!important}
