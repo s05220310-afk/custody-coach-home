@@ -22,3 +22,11 @@ ul{list-style:none}li{border-bottom:1px solid #cbd5dc;padding:16px 0}ul li:first
 .band{background:#18242b;color:#fff}
 footer.cc{padding:32px 0 48px}footer.cc a{margin-right:24px}footer.cc p{margin-top:16px;max-width:34em;color:#3a5a73}
 @media(max-width:800px){.g{row-gap:24px;padding-block:48px}.g>*,.steps{grid-column:1/-1}.steps{grid-template-columns:1fr}h1{font-size:44px}h2{font-size:30px}.btn{display:block;text-align:center}}
+/* inner pages */
+.page h1{grid-column:1/-1;font-size:56px;max-width:16em}.page h2{grid-column:1/-1}.sec>h2,.sec>h1+*{margin:0}.sec>h2{grid-column:1/6}
+.sec>h1~.main{grid-column:1/9}
+.main>*+*,.main article>*+*{margin-top:16px}.main h2{font-size:24px;margin-top:40px}.main h3{margin-top:32px}
+.main article{border-top:1px solid #cbd5dc;padding-top:24px}.main article h3{margin-top:0}
+.main ul{list-style:none}.main ol{padding-left:24px}.main a{display:inline-block;text-decoration:underline}.main>a:not(.btn){display:block;border-bottom:1px solid #cbd5dc;padding:12px 0;text-decoration:none}
+.main .btn,.band .btn{text-decoration:none;margin-top:32px}
+@media(max-width:800px){.page h1{font-size:40px}.sec>h1~.main{grid-column:1/-1}}
