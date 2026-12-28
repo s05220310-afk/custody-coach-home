@@ -1,0 +1,24 @@
+/* Home: one 12-column grid, flush left, 8px spacing. Sizes: 18 body, 36 heads, 72 hero. */
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#e9eff2;color:#18242b;font:400 18px/1.55 Inter,system-ui,sans-serif}
+img{display:block;width:100%;height:auto;border-radius:14px}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:3px solid #18242b;outline-offset:3px}
+header.cc,footer.cc,.g{width:min(1104px,100% - 40px);margin-inline:auto}
+header.cc{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:24px 0}
+.logo{font-weight:800}nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center}
+.b,strong,h3{font-weight:800}
+nav .b,.btn{display:inline-block;background:#4f9e05;color:#fff;font-weight:800;border-radius:12px;padding:8px 16px}.btn{padding:16px 32px;margin-top:32px}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:32px;align-content:start;padding-block:72px}
+.full{grid-column:1/-1}
+h1,h2{line-height:1.1;letter-spacing:-.025em;text-wrap:balance}h2{font-size:36px;grid-column:1/6}h3{font-size:18px;margin-bottom:8px}
+h1{grid-column:1/8;font-size:72px}.side{grid-column:8/-1}
+.hero{padding-top:48px}.s{margin-top:16px;color:#3a5a73}
+.main{grid-column:6/-1;max-width:34em}.main.two{max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.rule{border-top:2px solid #18242b}
+ul{list-style:none}li{border-bottom:1px solid #cbd5dc;padding:16px 0}ul li:first-child{padding-top:0}ul+p,p+p,p+ul{margin-top:24px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none}.steps li{border:0;border-top:1px solid #18242b}
+.left{grid-column:1/6}.right{grid-column:6/-1;max-width:34em}.left img{height:100%;object-fit:cover}.right h2{margin-bottom:24px}
+.chat p{margin:0 0 16px;padding:16px;border-radius:14px;background:#fff}.chat .me{background:#3a5a73;color:#fff}.chat b{display:block;color:#3f8104}
+.band{background:#18242b;color:#fff}
+footer.cc{padding:32px 0 48px}footer.cc a{margin-right:24px}footer.cc p{margin-top:16px;max-width:34em;color:#3a5a73}
+@media(max-width:800px){.g{row-gap:24px;padding-block:48px}.g>*,.steps{grid-column:1/-1}.steps{grid-template-columns:1fr}h1{font-size:44px}h2{font-size:30px}.btn{display:block;text-align:center}}
