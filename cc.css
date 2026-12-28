@@ -15,3 +15,5 @@ section.band{background:#18242b!important}section.band h2,section.band h2 *,sect
 [class*="bg-gradient"][class*="text-white"],[class*="bg-gradient"]:has(>.text-white),[class*="bg-gradient"]:has(>[class*="text-primary-foreground"]){background-color:#3f8104!important}
 section.band [class*="bg-gradient"][class*="text-transparent"]{color:#9fdc6b!important;-webkit-text-fill-color:#9fdc6b!important}
 :is([class*="bg-rose"],[class*="bg-violet"],[class*="bg-purple"],[class*="bg-teal"],[class*="bg-amber"])[class*="text-white"]{color:#18242b!important}
+
+@media(max-width:767px){div:has(>img[src="/img/home-truth.jpg"]){min-height:0!important;height:auto!important;aspect-ratio:6/5}}
